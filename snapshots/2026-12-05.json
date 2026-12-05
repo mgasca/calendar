@@ -1,0 +1,970 @@
+{
+  "version": 4,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T15:57:47Z",
+  "repository": "mgasca/calendar",
+  "ci": {
+    "workflow": "ci.yml",
+    "basis": "measured",
+    "runs": 30,
+    "window": {
+      "from": "2026-11-16T14:47:30Z",
+      "to": "2026-12-01T12:34:56Z"
+    },
+    "trend": {
+      "runs": 6,
+      "required": 20,
+      "window": {
+        "from": "2026-11-28T13:23:26Z",
+        "to": "2026-12-01T12:34:56Z"
+      }
+    },
+    "queue": {
+      "runs": 30,
+      "medianSeconds": 3,
+      "p90Seconds": 83,
+      "maxSeconds": 166
+    },
+    "jobs": [
+      {
+        "job": "ADR conventions",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 6,
+        "medianSeconds": 10,
+        "p90Seconds": 14,
+        "maxSeconds": 14,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 8,
+          "thresholdSeconds": 23
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": 1,
+          "lowSeconds": 0,
+          "highSeconds": 4,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Backend",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 96,
+        "medianSeconds": 126,
+        "p90Seconds": 222,
+        "maxSeconds": 277,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 112,
+          "thresholdSeconds": 196
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": 17.5,
+          "lowSeconds": 1,
+          "highSeconds": 56,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Changes",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 3,
+        "medianSeconds": 5,
+        "p90Seconds": 8,
+        "maxSeconds": 12,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 4,
+          "thresholdSeconds": 19
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": 0,
+          "lowSeconds": -1,
+          "highSeconds": 1,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Container image",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 64,
+        "medianSeconds": 135,
+        "p90Seconds": 334,
+        "maxSeconds": 570,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 92,
+          "thresholdSeconds": 240
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": 76.5,
+          "lowSeconds": 44,
+          "highSeconds": 140,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Docs site",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 66,
+        "medianSeconds": 93,
+        "p90Seconds": 103,
+        "maxSeconds": 111,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 87,
+          "thresholdSeconds": 167
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": 0,
+          "lowSeconds": -11,
+          "highSeconds": 10,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Flow binding",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 13,
+        "medianSeconds": 17,
+        "p90Seconds": 24,
+        "maxSeconds": 29,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 18,
+          "thresholdSeconds": 33
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": -1,
+          "lowSeconds": -3,
+          "highSeconds": 2,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Frontend",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 48,
+        "medianSeconds": 69,
+        "p90Seconds": 78,
+        "maxSeconds": 81,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 64,
+          "thresholdSeconds": 121
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": 1,
+          "lowSeconds": -9,
+          "highSeconds": 10,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Narratives",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 6,
+        "medianSeconds": 9,
+        "p90Seconds": 12,
+        "maxSeconds": 16,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 8,
+          "thresholdSeconds": 23
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": 0.5,
+          "lowSeconds": -1,
+          "highSeconds": 2,
+          "minEffectSeconds": 10
+        }
+      },
+      {
+        "job": "Native (Linux, ubuntu-24.04, desktop)",
+        "path": "publication",
+        "count": 19,
+        "minSeconds": 76,
+        "medianSeconds": 120,
+        "p90Seconds": 287,
+        "maxSeconds": 336,
+        "baseline": null,
+        "trend": null
+      },
+      {
+        "job": "Native (WASM, ubuntu-24.04, wasm)",
+        "path": "publication",
+        "count": 19,
+        "minSeconds": 51,
+        "medianSeconds": 76,
+        "p90Seconds": 306,
+        "maxSeconds": 363,
+        "baseline": null,
+        "trend": null
+      },
+      {
+        "job": "Native (Windows, windows-latest, desktop)",
+        "path": "publication",
+        "count": 18,
+        "minSeconds": 127,
+        "medianSeconds": 154,
+        "p90Seconds": 554,
+        "maxSeconds": 571,
+        "baseline": null,
+        "trend": null
+      },
+      {
+        "job": "Native (macOS, macos-latest, desktop)",
+        "path": "publication",
+        "count": 18,
+        "minSeconds": 51,
+        "medianSeconds": 121,
+        "p90Seconds": 402,
+        "maxSeconds": 464,
+        "baseline": null,
+        "trend": null
+      },
+      {
+        "job": "Tooling",
+        "path": "publication",
+        "count": 30,
+        "minSeconds": 35,
+        "medianSeconds": 40,
+        "p90Seconds": 44,
+        "maxSeconds": 46,
+        "baseline": {
+          "count": 31,
+          "medianSeconds": 41,
+          "thresholdSeconds": 56
+        },
+        "trend": {
+          "verdict": "inconclusive",
+          "recentRuns": 6,
+          "shiftSeconds": -1,
+          "lowSeconds": -3,
+          "highSeconds": 2,
+          "minEffectSeconds": 10
+        }
+      }
+    ]
+  },
+  "quality": {
+    "workflow": "ci.yml",
+    "basis": {
+      "runs": "measured",
+      "superseded": "inferred",
+      "jobs": "measured",
+      "guards": "inferred"
+    },
+    "sample": {
+      "runs": 55,
+      "ignoredRuns": 45,
+      "window": {
+        "from": "2026-11-23T08:31:03Z",
+        "to": "2026-12-01T23:55:52Z"
+      }
+    },
+    "rule": {
+      "confidence": 0.95,
+      "minTrials": 20
+    },
+    "guard": {
+      "job": "Tooling",
+      "step": "Test and lint tooling"
+    },
+    "scopes": [
+      {
+        "scope": "main",
+        "listQuery": "branch:main event:push",
+        "runs": {
+          "total": 17,
+          "passed": 11,
+          "passedAfterRerun": 0,
+          "failed": 3,
+          "cancelled": 3,
+          "superseded": 0,
+          "other": 0,
+          "reruns": 0
+        },
+        "failedRunIds": [
+          45596253102,
+          45163118794,
+          45163045105
+        ],
+        "rerunRunIds": [],
+        "jobs": [
+          {
+            "job": "ADR conventions",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Backend",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "CI result",
+            "required": true,
+            "trials": 14,
+            "failures": 3,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Changes",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Container image",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Docs site",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Flow binding",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Frontend",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Narratives",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (Linux, ubuntu-24.04, desktop)",
+            "required": false,
+            "trials": 14,
+            "failures": 3,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (WASM, ubuntu-24.04, wasm)",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (Windows, windows-latest, desktop)",
+            "required": false,
+            "trials": 14,
+            "failures": 3,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (macOS, macos-latest, desktop)",
+            "required": false,
+            "trials": 14,
+            "failures": 3,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Tooling",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "guardDays": [
+          {
+            "date": "2026-11-23",
+            "trials": 2,
+            "failures": 0
+          },
+          {
+            "date": "2026-11-25",
+            "trials": 6,
+            "failures": 0
+          },
+          {
+            "date": "2026-11-28",
+            "trials": 2,
+            "failures": 0
+          },
+          {
+            "date": "2026-11-30",
+            "trials": 3,
+            "failures": 0
+          },
+          {
+            "date": "2026-12-01",
+            "trials": 1,
+            "failures": 0
+          }
+        ]
+      },
+      {
+        "scope": "pullRequest",
+        "listQuery": "event:pull_request",
+        "runs": {
+          "total": 38,
+          "passed": 18,
+          "passedAfterRerun": 1,
+          "failed": 14,
+          "cancelled": 0,
+          "superseded": 5,
+          "other": 0,
+          "reruns": 4
+        },
+        "failedRunIds": [
+          46774334727,
+          46382342920,
+          46382167845,
+          45606207958,
+          45596604200,
+          45596520822,
+          45596511949,
+          45596307699,
+          45163548287,
+          45163423142,
+          45160978931,
+          45139577090,
+          45139524781,
+          45139257091
+        ],
+        "rerunRunIds": [
+          45606207958,
+          45603315434,
+          45163548287,
+          45139257091
+        ],
+        "jobs": [
+          {
+            "job": "ADR conventions",
+            "required": false,
+            "trials": 10,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Backend",
+            "required": false,
+            "trials": 10,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "CI result",
+            "required": true,
+            "trials": 41,
+            "failures": 22,
+            "verdict": "conclusive",
+            "rate": 0.5366,
+            "low": 0.3742,
+            "high": 0.6934
+          },
+          {
+            "job": "Cancel superseded runs",
+            "required": false,
+            "trials": 41,
+            "failures": 0,
+            "verdict": "conclusive",
+            "rate": 0,
+            "low": 0,
+            "high": 0.086
+          },
+          {
+            "job": "Changes",
+            "required": false,
+            "trials": 41,
+            "failures": 0,
+            "verdict": "conclusive",
+            "rate": 0,
+            "low": 0,
+            "high": 0.086
+          },
+          {
+            "job": "Container image",
+            "required": false,
+            "trials": 38,
+            "failures": 0,
+            "verdict": "conclusive",
+            "rate": 0,
+            "low": 0,
+            "high": 0.0925
+          },
+          {
+            "job": "Docs site",
+            "required": false,
+            "trials": 26,
+            "failures": 3,
+            "verdict": "conclusive",
+            "rate": 0.1154,
+            "low": 0.0245,
+            "high": 0.3015
+          },
+          {
+            "job": "Flow binding",
+            "required": false,
+            "trials": 2,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Frontend",
+            "required": false,
+            "trials": 15,
+            "failures": 2,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (Linux, ubuntu-24.04, desktop)",
+            "required": false,
+            "trials": 14,
+            "failures": 5,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (WASM, ubuntu-24.04, wasm)",
+            "required": false,
+            "trials": 14,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (Windows, windows-latest, desktop)",
+            "required": false,
+            "trials": 14,
+            "failures": 5,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Native (macOS, macos-latest, desktop)",
+            "required": false,
+            "trials": 14,
+            "failures": 5,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "job": "Tooling",
+            "required": false,
+            "trials": 6,
+            "failures": 0,
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "guardDays": [
+          {
+            "date": "2026-11-23",
+            "trials": 2,
+            "failures": 0
+          },
+          {
+            "date": "2026-11-25",
+            "trials": 1,
+            "failures": 0
+          },
+          {
+            "date": "2026-11-28",
+            "trials": 1,
+            "failures": 0
+          },
+          {
+            "date": "2026-11-30",
+            "trials": 1,
+            "failures": 0
+          },
+          {
+            "date": "2026-12-01",
+            "trials": 1,
+            "failures": 0
+          }
+        ]
+      }
+    ]
+  },
+  "flow": {
+    "basis": "measured",
+    "minSample": 5,
+    "window": {
+      "from": "2026-11-15T10:01:27Z",
+      "to": "2026-12-05T15:57:47Z"
+    },
+    "openPullRequests": {
+      "count": 7,
+      "drafts": 0,
+      "age": {
+        "count": 7,
+        "medianSeconds": 458825,
+        "p90Seconds": 3188600,
+        "maxSeconds": 3188600
+      }
+    },
+    "waitingForReview": {
+      "count": 5,
+      "oldestSeconds": 3133848
+    },
+    "leadTime": {
+      "sample": 80,
+      "stat": {
+        "count": 80,
+        "medianSeconds": 2632,
+        "p90Seconds": 89480,
+        "maxSeconds": 342779
+      }
+    },
+    "issueToMerge": {
+      "sample": 46,
+      "stat": {
+        "count": 46,
+        "medianSeconds": 92902,
+        "p90Seconds": 345004,
+        "maxSeconds": 33803890
+      }
+    },
+    "stacks": {
+      "mergedIntoBase": 20,
+      "open": []
+    },
+    "epics": []
+  },
+  "superseded": {
+    "basis": {
+      "detection": "inferred",
+      "timing": "measured"
+    },
+    "sample": {
+      "pairs": 28,
+      "ignored": 1,
+      "controlRuns": 30,
+      "cap": 30,
+      "minPairs": 3,
+      "window": {
+        "from": "2026-11-15T17:48:11Z",
+        "to": "2026-11-25T12:21:22Z"
+      }
+    },
+    "weeks": [
+      {
+        "week": "2026-11-09",
+        "pairs": 3,
+        "waitRuns": 3,
+        "waitMedianSeconds": 3,
+        "waitP90Seconds": 3,
+        "waitMaxSeconds": 3,
+        "pushGapMedianSeconds": 20,
+        "controlRuns": 0,
+        "controlWaitMedianSeconds": null
+      },
+      {
+        "week": "2026-11-16",
+        "pairs": 20,
+        "waitRuns": 20,
+        "waitMedianSeconds": 2,
+        "waitP90Seconds": 3,
+        "waitMaxSeconds": 127,
+        "pushGapMedianSeconds": 87,
+        "controlRuns": 14,
+        "controlWaitMedianSeconds": 3
+      },
+      {
+        "week": "2026-11-23",
+        "pairs": 5,
+        "waitRuns": 5,
+        "waitMedianSeconds": 86,
+        "waitP90Seconds": 837,
+        "waitMaxSeconds": 837,
+        "pushGapMedianSeconds": 278,
+        "controlRuns": 9,
+        "controlWaitMedianSeconds": 2
+      },
+      {
+        "week": "2026-11-30",
+        "pairs": 0,
+        "waitRuns": 0,
+        "waitMedianSeconds": null,
+        "waitP90Seconds": null,
+        "waitMaxSeconds": null,
+        "pushGapMedianSeconds": null,
+        "controlRuns": 7,
+        "controlWaitMedianSeconds": 2
+      }
+    ]
+  },
+  "e2e": {
+    "workflow": "e2e.yml",
+    "basis": "measured",
+    "sample": {
+      "runs": 22,
+      "cap": 30,
+      "window": {
+        "from": "2026-11-14T18:22:14Z",
+        "to": "2026-12-05T12:03:50Z"
+      }
+    },
+    "runs": [
+      {
+        "id": 47517646377,
+        "event": "schedule",
+        "createdAt": "2026-12-05T12:03:50Z",
+        "conclusion": "success",
+        "runSeconds": 486
+      },
+      {
+        "id": 47266350540,
+        "event": "schedule",
+        "createdAt": "2026-12-04T04:24:33Z",
+        "conclusion": "success",
+        "runSeconds": 474
+      },
+      {
+        "id": 47019827665,
+        "event": "schedule",
+        "createdAt": "2026-12-03T02:27:22Z",
+        "conclusion": "success",
+        "runSeconds": 609
+      },
+      {
+        "id": 46746822321,
+        "event": "schedule",
+        "createdAt": "2026-12-01T21:15:29Z",
+        "conclusion": "success",
+        "runSeconds": 667
+      },
+      {
+        "id": 46432458006,
+        "event": "schedule",
+        "createdAt": "2026-11-30T13:50:13Z",
+        "conclusion": "success",
+        "runSeconds": 619
+      },
+      {
+        "id": 46260157405,
+        "event": "schedule",
+        "createdAt": "2026-11-29T12:02:01Z",
+        "conclusion": "success",
+        "runSeconds": 651
+      },
+      {
+        "id": 46141950988,
+        "event": "schedule",
+        "createdAt": "2026-11-28T11:52:57Z",
+        "conclusion": "success",
+        "runSeconds": 454
+      },
+      {
+        "id": 45999333501,
+        "event": "schedule",
+        "createdAt": "2026-11-27T12:31:18Z",
+        "conclusion": "success",
+        "runSeconds": 470
+      },
+      {
+        "id": 45822202955,
+        "event": "schedule",
+        "createdAt": "2026-11-26T12:42:43Z",
+        "conclusion": "success",
+        "runSeconds": 606
+      },
+      {
+        "id": 45619478293,
+        "event": "schedule",
+        "createdAt": "2026-11-25T13:01:56Z",
+        "conclusion": "success",
+        "runSeconds": 417
+      },
+      {
+        "id": 45407520380,
+        "event": "schedule",
+        "createdAt": "2026-11-24T13:50:03Z",
+        "conclusion": "success",
+        "runSeconds": 243
+      },
+      {
+        "id": 45178833628,
+        "event": "schedule",
+        "createdAt": "2026-11-23T12:55:11Z",
+        "conclusion": "success",
+        "runSeconds": 370
+      },
+      {
+        "id": 45017736817,
+        "event": "schedule",
+        "createdAt": "2026-11-22T11:31:22Z",
+        "conclusion": "success",
+        "runSeconds": 312
+      },
+      {
+        "id": 44897963778,
+        "event": "schedule",
+        "createdAt": "2026-11-21T11:12:06Z",
+        "conclusion": "success",
+        "runSeconds": 381
+      },
+      {
+        "id": 44730308289,
+        "event": "schedule",
+        "createdAt": "2026-11-20T11:46:23Z",
+        "conclusion": "success",
+        "runSeconds": 340
+      },
+      {
+        "id": 44517823659,
+        "event": "schedule",
+        "createdAt": "2026-11-19T11:46:39Z",
+        "conclusion": "success",
+        "runSeconds": 331
+      },
+      {
+        "id": 44298204814,
+        "event": "schedule",
+        "createdAt": "2026-11-18T11:49:45Z",
+        "conclusion": "success",
+        "runSeconds": 223
+      },
+      {
+        "id": 44078675177,
+        "event": "schedule",
+        "createdAt": "2026-11-17T11:57:35Z",
+        "conclusion": "success",
+        "runSeconds": 325
+      },
+      {
+        "id": 43858340775,
+        "event": "schedule",
+        "createdAt": "2026-11-16T11:30:20Z",
+        "conclusion": "failure",
+        "runSeconds": 72
+      },
+      {
+        "id": 43706879458,
+        "event": "schedule",
+        "createdAt": "2026-11-15T11:01:28Z",
+        "conclusion": "success",
+        "runSeconds": 235
+      },
+      {
+        "id": 43705021443,
+        "event": "workflow_dispatch",
+        "createdAt": "2026-11-15T10:38:01Z",
+        "conclusion": "success",
+        "runSeconds": 325
+      },
+      {
+        "id": 43626219006,
+        "event": "workflow_dispatch",
+        "createdAt": "2026-11-14T18:22:14Z",
+        "conclusion": "success",
+        "runSeconds": 220
+      }
+    ]
+  }
+}

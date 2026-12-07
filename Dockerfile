@@ -13,7 +13,7 @@ RUN pnpm --filter @calendar/web build
 
 # The Rust toolchain is the one backend/rust-toolchain.toml pins: rustup reads the file, so when this image is
 # behind or ahead of the pin it installs the pinned toolchain instead of building with its own.
-FROM rust:1.100.0-slim-trixie@sha256:6f14b2b4b278ec0d50aa1d69541c304ce0f95e0f6268487aa9924af1c2e9aebe AS build
+FROM rust:1.100.1-slim-trixie@sha256:391b75c3f92c9be38199a8c5b93a4e05394f1b33e288aac99f327706f918a578 AS build
 WORKDIR /src/backend
 COPY backend/rust-toolchain.toml ./
 RUN rustup toolchain install
@@ -51,7 +51,7 @@ RUN touch crates/calendar-domain/src/lib.rs crates/calendar-infrastructure/src/l
 # wasm-bindgen crate in native/Cargo.lock. Cold, compiling that CLI took about 2 minutes and the dependencies about
 # 3 (#1037), so each is a layer of its own that the Buildx cache keeps until its own input moves. The wasm and its glue
 # also get .gz copies, which calendar-api serves to a client that accepts gzip (#1044).
-FROM rust:1.100.0-slim-trixie@sha256:6f14b2b4b278ec0d50aa1d69541c304ce0f95e0f6268487aa9924af1c2e9aebe AS native-toolchain
+FROM rust:1.100.1-slim-trixie@sha256:391b75c3f92c9be38199a8c5b93a4e05394f1b33e288aac99f327706f918a578 AS native-toolchain
 WORKDIR /src/native
 COPY native/rust-toolchain.toml ./
 RUN rustup toolchain install

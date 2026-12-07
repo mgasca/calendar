@@ -14,7 +14,7 @@
     "@calendar/api-client": "workspace:*"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "typescript": "~6.0.3",

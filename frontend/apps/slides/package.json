@@ -14,7 +14,7 @@
     "@calendar/theme": "workspace:*"
   },
   "devDependencies": {
-    "@slidev/cli": "53.2.0",
+    "@slidev/cli": "53.2.1",
     "@slidev/theme-default": "0.25.0",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",

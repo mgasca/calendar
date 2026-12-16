@@ -1,7 +1,7 @@
 {
   "version": 4,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T02:41:04Z",
+  "generatedAt": "2026-12-16T17:37:58Z",
   "repository": "mgasca/calendar",
   "ci": {
     "workflow": "ci.yml",
@@ -279,10 +279,10 @@
       "guards": "inferred"
     },
     "sample": {
-      "runs": 48,
-      "ignoredRuns": 52,
+      "runs": 47,
+      "ignoredRuns": 53,
       "window": {
-        "from": "2026-11-25T10:36:30Z",
+        "from": "2026-11-25T10:45:34Z",
         "to": "2026-12-14T08:30:37Z"
       }
     },
@@ -479,10 +479,10 @@
         "scope": "pullRequest",
         "listQuery": "event:pull_request",
         "runs": {
-          "total": 35,
+          "total": 34,
           "passed": 21,
           "passedAfterRerun": 1,
-          "failed": 8,
+          "failed": 7,
           "cancelled": 0,
           "superseded": 5,
           "other": 0,
@@ -495,8 +495,7 @@
           46774334727,
           46382342920,
           46382167845,
-          45606207958,
-          45596604200
+          45606207958
         ],
         "rerunRunIds": [
           45606207958,
@@ -506,7 +505,7 @@
           {
             "job": "ADR conventions",
             "required": false,
-            "trials": 7,
+            "trials": 6,
             "failures": 0,
             "verdict": "inconclusive",
             "rate": null,
@@ -526,52 +525,52 @@
           {
             "job": "CI result",
             "required": true,
-            "trials": 35,
-            "failures": 13,
+            "trials": 34,
+            "failures": 12,
             "verdict": "conclusive",
-            "rate": 0.3714,
-            "low": 0.2147,
-            "high": 0.5508
+            "rate": 0.3529,
+            "low": 0.1975,
+            "high": 0.5351
           },
           {
             "job": "Cancel superseded runs",
             "required": false,
-            "trials": 35,
+            "trials": 34,
             "failures": 0,
             "verdict": "conclusive",
             "rate": 0,
             "low": 0,
-            "high": 0.1
+            "high": 0.1028
           },
           {
             "job": "Changes",
             "required": false,
-            "trials": 35,
+            "trials": 34,
             "failures": 0,
             "verdict": "conclusive",
             "rate": 0,
             "low": 0,
-            "high": 0.1
+            "high": 0.1028
           },
           {
             "job": "Container image",
             "required": false,
-            "trials": 33,
+            "trials": 32,
             "failures": 0,
             "verdict": "conclusive",
             "rate": 0,
             "low": 0,
-            "high": 0.1058
+            "high": 0.1089
           },
           {
             "job": "Docs site",
             "required": false,
-            "trials": 20,
+            "trials": 19,
             "failures": 0,
-            "verdict": "conclusive",
-            "rate": 0,
-            "low": 0,
-            "high": 0.1684
+            "verdict": "inconclusive",
+            "rate": null,
+            "low": null,
+            "high": null
           },
           {
             "job": "Flow binding",
@@ -596,8 +595,8 @@
           {
             "job": "Native (Linux, ubuntu-24.04, desktop)",
             "required": false,
-            "trials": 10,
-            "failures": 1,
+            "trials": 9,
+            "failures": 0,
             "verdict": "inconclusive",
             "rate": null,
             "low": null,
@@ -606,7 +605,7 @@
           {
             "job": "Native (WASM, ubuntu-24.04, wasm)",
             "required": false,
-            "trials": 10,
+            "trials": 9,
             "failures": 0,
             "verdict": "inconclusive",
             "rate": null,
@@ -616,8 +615,8 @@
           {
             "job": "Native (Windows, windows-latest, desktop)",
             "required": false,
-            "trials": 10,
-            "failures": 1,
+            "trials": 9,
+            "failures": 0,
             "verdict": "inconclusive",
             "rate": null,
             "low": null,
@@ -626,8 +625,8 @@
           {
             "job": "Native (macOS, macos-latest, desktop)",
             "required": false,
-            "trials": 10,
-            "failures": 1,
+            "trials": 9,
+            "failures": 0,
             "verdict": "inconclusive",
             "rate": null,
             "low": null,
@@ -673,43 +672,43 @@
     "basis": "measured",
     "minSample": 5,
     "window": {
-      "from": "2026-11-16T02:41:04Z",
-      "to": "2026-12-16T02:41:04Z"
+      "from": "2026-11-16T17:37:58Z",
+      "to": "2026-12-16T17:37:58Z"
     },
     "openPullRequests": {
       "count": 11,
       "drafts": 0,
       "age": {
         "count": 11,
-        "medianSeconds": 1219518,
-        "p90Seconds": 4036445,
-        "maxSeconds": 4091197
+        "medianSeconds": 1273332,
+        "p90Seconds": 4090259,
+        "maxSeconds": 4145011
       }
     },
     "waitingForReview": {
       "count": 10,
-      "oldestSeconds": 4036445
+      "oldestSeconds": 4090259
     },
     "leadTime": {
-      "sample": 49,
+      "sample": 32,
       "stat": {
-        "count": 49,
-        "medianSeconds": 5003,
-        "p90Seconds": 176856,
+        "count": 32,
+        "medianSeconds": 9801,
+        "p90Seconds": 193274,
         "maxSeconds": 342779
       }
     },
     "issueToMerge": {
-      "sample": 25,
+      "sample": 14,
       "stat": {
-        "count": 25,
-        "medianSeconds": 90272,
-        "p90Seconds": 447178,
-        "maxSeconds": 33803890
+        "count": 14,
+        "medianSeconds": 90312,
+        "p90Seconds": 447154,
+        "maxSeconds": 447178
       }
     },
     "stacks": {
-      "mergedIntoBase": 14,
+      "mergedIntoBase": 13,
       "open": []
     },
     "epics": []
@@ -795,11 +794,18 @@
       "runs": 30,
       "cap": 30,
       "window": {
-        "from": "2026-11-15T11:01:28Z",
-        "to": "2026-12-15T23:16:04Z"
+        "from": "2026-11-16T11:30:20Z",
+        "to": "2026-12-16T14:28:41Z"
       }
     },
     "runs": [
+      {
+        "id": 49820020391,
+        "event": "schedule",
+        "createdAt": "2026-12-16T14:28:41Z",
+        "conclusion": "success",
+        "runSeconds": 462
+      },
       {
         "id": 49671971283,
         "event": "schedule",
@@ -1002,13 +1008,6 @@
         "createdAt": "2026-11-16T11:30:20Z",
         "conclusion": "failure",
         "runSeconds": 72
-      },
-      {
-        "id": 43706879458,
-        "event": "schedule",
-        "createdAt": "2026-11-15T11:01:28Z",
-        "conclusion": "success",
-        "runSeconds": 235
       }
     ]
   }

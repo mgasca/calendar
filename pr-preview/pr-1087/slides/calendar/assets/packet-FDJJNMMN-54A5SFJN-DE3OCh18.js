@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{D as t,E as n,Y as r}from"./chunk-FWUIELN6-Cpi0nPm2.js";function i(){return(i=e((()=>{t(),r()})))()}i();export{n as createPacketServices};

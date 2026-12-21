@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{o as t,r as n}from"./chunk-42YUCIBL-COmAfdqa.js";var r;function i(){return(i=e((()=>{t(),r=n((e,t,n)=>{let r=new Set,i=t;for(;i!==void 0&&!r.has(i);){if(i===e)return!0;r.add(i),i=n(i)}return!1},`wouldCreateContainmentCycle`)})))()}export{r as n,i as t};

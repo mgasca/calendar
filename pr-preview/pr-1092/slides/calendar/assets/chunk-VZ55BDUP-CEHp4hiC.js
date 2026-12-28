@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{o,r}from"./chunk-42YUCIBL-COmAfdqa.js";import{L as e,x as i}from"./chunk-2RP5QIEU-CkR8A2OG.js";var a;function t(){return(t=n((()=>{i(),o(),a=r((n,o)=>{let r;return o===`sandbox`&&(r=e(`#i`+n)),e(o===`sandbox`?r.nodes()[0].contentDocument.body:`body`).select(`[id="${n}"]`)},`getDiagramElement`)})))()}export{t as n,a as t};

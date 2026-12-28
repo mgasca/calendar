@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{o as t,r}from"./chunk-42YUCIBL-COmAfdqa.js";function e(n,t){n.accDescr&&t.setAccDescription?.(n.accDescr),n.accTitle&&t.setAccTitle?.(n.accTitle),n.title&&t.setDiagramTitle?.(n.title)}function i(){return(i=n((()=>{t(),r(e,`populateCommonDb`)})))()}export{e as n,i as t};

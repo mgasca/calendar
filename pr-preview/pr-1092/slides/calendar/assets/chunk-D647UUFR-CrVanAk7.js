@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{o as t,r}from"./chunk-42YUCIBL-COmAfdqa.js";var e;function i(){return(i=n((()=>{t(),e=class{constructor(n){this.init=n,this.records=this.init()}static{r(this,`ImperativeState`)}reset(){this.records=this.init()}}})))()}export{i as n,e as t};

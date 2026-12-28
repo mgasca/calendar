@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";var t;function e(){return(e=n((()=>{t=(n,t)=>{let e=n.__vccOpts||n;for(let[n,r]of t)e[n]=r;return e}})))()}export{e as n,t};

@@ -1,0 +1,24 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{l as t,u}from"./Mermaid-BjMoNoI1.js";import{o,r}from"./chunk-42YUCIBL-COmAfdqa.js";import{E,x}from"./chunk-2RP5QIEU-CkR8A2OG.js";import{M,Q,T,Z,b,l,m,nt as d,o as s,x as g,y}from"./chunk-L2MXK2W4-CpRJH9nj.js";import{t as L}from"./chunk-VSULCTJ3-BtyTNc_Z.js";import{i,p}from"./chunk-DNOZYBWV-BhMAWW9w.js";import{n,t as S}from"./chunk-FWNJ5EAJ-H1X-hG5w.js";import{A,D,G,H,I,J,N,Y,f,h,l as k,o as P,q,r as R,v,w,x as B,z}from"./chunk-FWUIELN6-BI6ig62J.js";var V,a,U,W,j,K,F,O,C,X,_;function c(){return(c=e((()=>{S(),q(),G(),H(),z(),I(),N(),A(),D(),w(),B(),v(),h(),f(),k(),P(),R(),Y(),t(),p(),L(),M(),x(),o(),V=m.packet,a=class{constructor(){this.packet=[],this.setAccTitle=Q,this.getAccTitle=b,this.setDiagramTitle=d,this.getDiagramTitle=T,this.getAccDescription=y,this.setAccDescription=Z}static{r(this,`PacketDB`)}getConfig(){let e=i({...V,...g().packet});return e.showBits&&(e.paddingY+=10),e}getPacket(){return this.packet}pushWord(e){e.length>0&&this.packet.push(e)}clear(){s(),this.packet=[]}},U=1e4,W=r((e,t)=>{n(e,t);let u=-1,o=[],r=1,{bitsPerRow:x}=t.getConfig();for(let{start:M,end:Q,bits:T,label:Z}of e.blocks){if(M!==void 0&&Q!==void 0&&Q<M)throw Error(`Packet block ${M} - ${Q} is invalid. End must be greater than start.`);if((M??=u+1)!==u+1)throw Error(`Packet block ${M} - ${Q??M} is not contiguous. It should start from ${u+1}.`);if(T===0)throw Error(`Packet block ${M} is invalid. Cannot have a zero bit field.`);for(Q??=M+(T??1)-1,T??=Q-M+1,u=Q,E.debug(`Packet block ${M} - ${u} with label ${Z}`);o.length<=x+1&&t.getPacket().length<U;){let[e,u]=j({start:M,end:Q,bits:T,label:Z},r,x);if(o.push(e),e.end+1===r*x&&(t.pushWord(o),o=[],r++),!u)break;({start:M,end:Q,bits:T,label:Z}=u)}}t.pushWord(o)},`populate`),j=r((e,t,u)=>{if(e.start===void 0)throw Error(`start should have been set during first phase`);if(e.end===void 0)throw Error(`end should have been set during first phase`);if(e.start>e.end)throw Error(`Block start ${e.start} is greater than block end ${e.end}.`);if(e.end+1<=t*u)return[e,void 0];let o=t*u-1,r=t*u;return[{start:e.start,end:o,label:e.label,bits:o-e.start},{start:r,end:e.end,label:e.label,bits:e.end-r}]},`getNextFittingBlock`),K={parser:{yy:void 0},parse:r(async e=>{let t=await J(`packet`,e),u=K.parser?.yy;if(!(u instanceof a))throw Error(`parser.parser?.yy was not a PacketDB. This is due to a bug within Mermaid, please report this issue at https://github.com/mermaid-js/mermaid/issues.`);E.debug(t),W(t,u)},`parse`)},F=r((e,t,o,r)=>{let E=r.db,x=E.getConfig(),{rowHeight:M,paddingY:Q,bitWidth:T,bitsPerRow:Z}=x,b=E.getPacket(),m=E.getDiagramTitle(),d=M+Q,s=d*(b.length+1)-(m?0:M),g=T*Z+2,y=u(t);y.attr(`viewBox`,`0 0 ${g} ${s}`),l(y,s,g,x.useMaxWidth);for(let[e,t]of b.entries())O(y,t,e,x);y.append(`text`).text(m).attr(`x`,g/2).attr(`y`,s-d/2).attr(`dominant-baseline`,`middle`).attr(`text-anchor`,`middle`).attr(`class`,`packetTitle`)},`draw`),O=r((e,t,u,{rowHeight:o,paddingX:r,paddingY:E,bitWidth:x,bitsPerRow:M,showBits:Q,bitOrder:T})=>{let Z=e.append(`g`),b=u*(o+E)+E,l=T===`descending`;for(let e of t){let t=e.end-e.start+1,u=e.start%M,E=(l?M-u-t:u)*x+1,T=t*x-r;if(Z.append(`rect`).attr(`x`,E).attr(`y`,b).attr(`width`,T).attr(`height`,o).attr(`class`,`packetBlock`),Z.append(`text`).attr(`x`,E+T/2).attr(`y`,b+o/2).attr(`class`,`packetLabel`).attr(`dominant-baseline`,`middle`).attr(`text-anchor`,`middle`).text(e.label),!Q)continue;let[m,d]=l?[e.end,e.start]:[e.start,e.end],s=t===1,g=b-2;Z.append(`text`).attr(`x`,E+(s?T/2:0)).attr(`y`,g).attr(`class`,`packetByte start`).attr(`dominant-baseline`,`auto`).attr(`text-anchor`,s?`middle`:`start`).text(m),s||Z.append(`text`).attr(`x`,E+T).attr(`y`,g).attr(`class`,`packetByte end`).attr(`dominant-baseline`,`auto`).attr(`text-anchor`,`end`).text(d)}},`drawWord`),C={draw:F},X={byteFontSize:`10px`,startByteColor:`black`,endByteColor:`black`,labelColor:`black`,labelFontSize:`12px`,titleColor:`black`,titleFontSize:`14px`,blockStrokeColor:`black`,blockStrokeWidth:`1`,blockFillColor:`#efefef`},_={parser:K,get db(){return new a},renderer:C,styles:r(({packet:e}={})=>{let t=i(X,e);return`
+	.packetByte {
+		font-size: ${t.byteFontSize};
+	}
+	.packetByte.start {
+		fill: ${t.startByteColor};
+	}
+	.packetByte.end {
+		fill: ${t.endByteColor};
+	}
+	.packetLabel {
+		fill: ${t.labelColor};
+		font-size: ${t.labelFontSize};
+	}
+	.packetTitle {
+		fill: ${t.titleColor};
+		font-size: ${t.titleFontSize};
+	}
+	.packetBlock {
+		stroke: ${t.blockStrokeColor};
+		stroke-width: ${t.blockStrokeWidth};
+		fill: ${t.blockFillColor};
+	}
+	`},`styles`)}})))()}c();export{_ as diagram};
